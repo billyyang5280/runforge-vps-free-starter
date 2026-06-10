@@ -8,13 +8,46 @@ Learn the basics of **self-hosting** on a **Linux server** with copy-paste comma
 
 ---
 
+## Live Test Screenshots
+
+These screenshots show the VPS setup running on a real Ubuntu server, including Docker installation, firewall hardening, Fail2Ban protection, and Nginx reverse proxy testing.
+
+## Docker Engine Installed and Verified
+
+![Docker Engine Installed and Verified](screenshots/02-docker-install-success.png)
+
+Docker has been successfully installed and verified on a fresh Ubuntu VPS.
+
+## UFW Firewall Locked Down
+
+![UFW Firewall Locked Down](screenshots/03-ufw-status.png)
+
+UFW is configured to allow only the required ports while blocking unnecessary access.
+
+## Fail2Ban Protecting SSH
+
+![Fail2Ban Protecting SSH](screenshots/04-fail2ban-status.png)
+
+Fail2Ban is active and monitoring SSH login attempts to help reduce brute-force risk.
+
+## Nginx Reverse Proxy Working
+
+![Nginx Reverse Proxy Working](screenshots/06-nginx-reverse-proxy-working.png)
+
+Nginx is successfully routing traffic through a reverse proxy to the deployed app.
+
+---
+
 ## What You'll Learn
 
-- Install Docker Engine from the official repository on Ubuntu
-- Run your first container on a Linux VPS
-- Serve a simple web page with Nginx in Docker
-- Configure a basic Nginx reverse proxy on the host
-- Understand the foundation of self-hosting and homelab deployments
+- VPS provisioning basics
+- SSH hardening
+- UFW firewall setup
+- Fail2Ban protection
+- Docker installation
+- Docker Compose deployment
+- Nginx reverse proxy configuration
+- Basic production server security
 
 ---
 
@@ -25,6 +58,7 @@ Learn the basics of **self-hosting** on a **Linux server** with copy-paste comma
 | [Quick-Start.md](Quick-Start.md) | Step-by-step walkthrough with verification commands |
 | [docker-install.sh](docker-install.sh) | Docker Engine installer for Ubuntu |
 | [nginx-example.conf](nginx-example.conf) | Reverse proxy config for `localhost:8080` |
+| `screenshots/` | Live test screenshots from a real Ubuntu VPS |
 | `assets/` | RunForge logo and free starter thumbnail |
 
 ---
@@ -58,26 +92,6 @@ Follow [Quick-Start.md](Quick-Start.md).
 
 ---
 
-## Looking For The Full Version?
-
-This repository covers Docker installation and a basic deployment. The **RunForge VPS Starter Pack** is the complete production workflow:
-
-- SSH hardening
-- UFW firewall
-- Fail2Ban
-- Docker Compose
-- Nginx reverse proxy (full guide)
-- Automated backups
-- Monitoring basics
-- Troubleshooting reference
-- Deployment checklists
-- 12 detailed guides
-- 6 automation scripts
-
-**[RunForge VPS Starter Pack on Gumroad](https://ryzenlycan.gumroad.com/l/runforge-vps-starter-pack)**
-
----
-
 ## Requirements
 
 - Ubuntu 22.04 or 24.04 VPS
@@ -89,6 +103,25 @@ This repository covers Docker installation and a basic deployment. The **RunForg
 ## Disclaimer
 
 You are responsible for your own servers and security. This free starter is for learning. Test on a non-production VPS before running anything critical.
+
+---
+
+## Need the Complete Version?
+
+This free repository demonstrates the basics.
+
+The complete **RunForge VPS Starter Pack** includes:
+
+- Step-by-step deployment guides
+- Production-ready documentation
+- Security hardening walkthroughs
+- Nginx reverse proxy setup
+- Docker deployment workflows
+- Troubleshooting guides
+- Future updates
+
+**Get the full package:**  
+https://ryzenlycan.gumroad.com/l/runforge-vps-starter-pack
 
 ---
 

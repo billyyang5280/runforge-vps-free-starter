@@ -1,20 +1,18 @@
 # Screenshots
 
-Optional screenshots for the README or GitHub social preview. Capture these during your first successful walkthrough.
+Live test screenshots (v1.0.2) are included in this folder and embedded in the root `README.md`.
 
-| # | Filename | Description |
-|---|----------|-------------|
-| 1 | `01-ssh-terminal.png` | SSH login showing Ubuntu shell prompt |
-| 2 | `02-docker-install.png` | `docker --version` and `hello-world` success output |
-| 3 | `03-docker-ps.png` | `docker ps` showing running Nginx container |
-| 4 | `04-nginx-container.png` | `curl localhost:8080` returning HTML |
-| 5 | `05-browser-site.png` | Browser displaying the deployed page at server IP |
+| File | README section |
+|------|----------------|
+| `02-docker-install-success.png` | Docker Engine Installed and Verified |
+| `03-ufw-status.png` | UFW Firewall Locked Down |
+| `04-fail2ban-status.png` | Fail2Ban Protecting SSH |
+| `06-nginx-reverse-proxy-working.png` | Nginx Reverse Proxy Working |
 
 ## Tips
 
 - Crop sensitive data (IPs, hostnames) if sharing publicly
 - PNG format, 1920×1080 or native resolution
-- Place finished images in this `screenshots/` folder
 
 ---
 
